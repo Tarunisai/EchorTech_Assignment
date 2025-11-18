@@ -4,7 +4,7 @@
 
 ### Total word count
 
-### Unique words (case-insensitive)
+### Unique words 
 
 ### Reversed sentence
 
